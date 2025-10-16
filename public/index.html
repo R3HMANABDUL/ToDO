@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My To-Do List</title>
+  <link rel="stylesheet" href="./Css/Style.css">
+  <link href="https://unpkg.com/tabulator-tables@6.3.1/dist/css/tabulator.min.css" rel="stylesheet">
+
+</head>
+<body>
+  <div class="container">
+    <h1>My To-Do List</h1>
+
+    <!-- Form for new task -->
+    <form id="todoForm">
+      <input type="text" id="MyToDo" name="MyToDo" placeholder="Enter new task..." required>
+      <button type="submit">Add Task</button>
+    </form>
+
+    <!-- Task list -->
+    <!-- <ul id="taskList"></ul> -->
+  </div>
+
+  <!-- ///////// -->
+  <div class="Tablecontainer">
+    <div id="taskList"></div>
+
+  </div>
+
+<div id="viewModal" style="display:none; position:fixed; top:20%; left:50%; transform:translateX(-50%);
+     background:white; padding:20px; border:1px solid #ccc; z-index:1000;">
+  <h3>Task Details</h3>
+  <p id="taskDetail"></p>
+  <button onclick="closeModal()">Close</button>
+</div>
+
+
+
+<script type="text/javascript" src="https://unpkg.com/tabulator-tables@6.3.1/dist/js/tabulator.min.js"></script>
+  <script src="script.js"></script>
+  <script src="Tabulated.js"></script>
+</body>
+</html>
